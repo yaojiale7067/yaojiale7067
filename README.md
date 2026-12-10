@@ -7,6 +7,11 @@
 - 可能不知道哪天就死了吧
 - Maybe I don't know which day I will die.
 -->
+## 🛠️ Tech Stack / 技术栈
+
+- **Languages / 语言**：`Python` `C` `C++` `C#` `.NET`
+- **Frameworks & Tools / 框架与工具**：`esp idf` `arduino` `stm32 cubeMX & keil mdk` `FreeRTOS`
+
 ### $my blog
 - https://yaojiale7067.github.io/
 - https://yaojiale7067blog.pages.dev/
