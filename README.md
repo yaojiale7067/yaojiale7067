@@ -5,7 +5,7 @@
 - from shanghai
 - 兴趣爱好： Linux  ·  Minecraft ·  Open Source · 嵌入式
 - 嵌入式 : ESP32 · STM32F103C8T6 ·   STM32H743 
-  
+
 <!---
 - 可能不知道哪天就死了吧
 - Maybe I don't know which day I will die.
@@ -16,7 +16,8 @@
 - **Frameworks & Tools / 框架与工具**：`esp idf` `arduino` `stm32 cubeMX & keil mdk` `FreeRTOS` `platfrom IO` `LVGL V8.3.11`
 
 ## X被封了(≧﹏ ≦)
-
+## 给我发送匿名消息：
+- https://ngl.link/yaojiale7067/zilla
 ### $my blog
 - https://yaojiale7067.github.io/
 - https://yaojiale7067blog.pages.dev/
