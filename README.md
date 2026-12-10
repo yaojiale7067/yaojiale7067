@@ -10,7 +10,7 @@
 ## 🛠️ Tech Stack / 技术栈
 
 - **Languages / 语言**：`Python` `C` `C++` `C#` `.NET`
-- **Frameworks & Tools / 框架与工具**：`esp idf` `arduino` `stm32 cubeMX & keil mdk` `FreeRTOS`
+- **Frameworks & Tools / 框架与工具**：`esp idf` `arduino` `stm32 cubeMX & keil mdk` `FreeRTOS` `platfrom IO`
 
 ### $my blog
 - https://yaojiale7067.github.io/
