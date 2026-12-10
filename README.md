@@ -3,6 +3,8 @@
 - 14-year-old student
 - 来自上海
 - from shanghai
+- 兴趣爱好： Linux  ·  Minecraft ·  Open Source
+  
 <!---
 - 可能不知道哪天就死了吧
 - Maybe I don't know which day I will die.
