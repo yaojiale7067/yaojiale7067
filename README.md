@@ -1,6 +1,8 @@
 ## $Welcome! Here is YJL_SAMA 🌠
 - 14岁,事学生
 - 14-year-old student
+- 来自上海
+- from shanghai
 <!---
 - 可能不知道哪天就死了吧
 - Maybe I don't know which day I will die.
