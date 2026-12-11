@@ -3,8 +3,7 @@
 - 14-year-old student
 - 来自上海
 - from shanghai
-- 兴趣爱好： Linux  ·  Minecraft ·  Open Source · 嵌入式
-- 正在学习的嵌入式开发板 : ESP32 · STM32F103C8T6 ·   STM32H743 
+- 兴趣爱好： Linux  ·  Minecraft ·  Open Source · 嵌入式 
 
 <!---
 - 可能不知道哪天就死了吧
