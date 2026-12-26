@@ -14,7 +14,6 @@
 - **Languages / 语言**：`Python` `C` `C++` `C#` `.NET`
 - **Frameworks & Tools / 框架与工具**：`esp idf` `arduino` `stm32 cubeMX & keil mdk` `FreeRTOS` `platfrom IO` `LVGL V8.3.11`
 
-## X被封了(≧﹏ ≦)
 ## 给我发送匿名消息：
 - https://ngl.link/yaojiale7067/zilla
 ### $my blog
